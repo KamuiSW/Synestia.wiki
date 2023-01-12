@@ -1,1 +1,0 @@
-Today I added simple movement to the game. you are able to walk around with WASD, and jump with the space bar. I also added crouching and stuff. next log I will be working on the inventory system.
